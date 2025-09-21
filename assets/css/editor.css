@@ -1,0 +1,105 @@
+/**
+ * Medium Blocks Editor Styles
+ * Styles for the block editor interface
+ */
+
+/* Block Editor Enhancements */
+.wp-block-medium-blocks-highlight-text {
+    background: rgba(255, 192, 23, 0.5);
+    padding: 0.1em 0.2em;
+    border-radius: 2px;
+    font-weight: 600;
+}
+
+.wp-block-medium-blocks-large-quote {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    border-left: 4px solid #1a8917;
+    background: rgba(26, 137, 23, 0.05);
+    font-style: italic;
+    font-size: 1.25rem;
+}
+
+.wp-block-medium-blocks-story-header {
+    padding: 1.5rem;
+    border: 2px dashed #ddd;
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.02);
+}
+
+.wp-block-medium-blocks-divider {
+    margin: 2rem 0;
+    text-align: center;
+    padding: 1rem;
+    border: 1px dashed #ddd;
+    background: rgba(0, 0, 0, 0.02);
+}
+
+.wp-block-medium-blocks-author-card {
+    display: flex;
+    gap: 1rem;
+    padding: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.02);
+}
+
+.wp-block-medium-blocks-reading-progress,
+.wp-block-medium-blocks-clap-counter {
+    padding: 1rem;
+    border: 2px dashed #1a8917;
+    border-radius: 8px;
+    background: rgba(26, 137, 23, 0.05);
+    text-align: center;
+    font-weight: 600;
+}
+
+.wp-block-medium-blocks-story-footer {
+    padding: 2rem;
+    border: 2px solid #1a8917;
+    border-radius: 8px;
+    background: rgba(26, 137, 23, 0.05);
+    text-align: center;
+}
+
+/* Block Icons */
+.wp-block-medium-blocks-highlight-text::before,
+.wp-block-medium-blocks-large-quote::before,
+.wp-block-medium-blocks-story-header::before,
+.wp-block-medium-blocks-divider::before,
+.wp-block-medium-blocks-author-card::before,
+.wp-block-medium-blocks-reading-progress::before,
+.wp-block-medium-blocks-clap-counter::before,
+.wp-block-medium-blocks-story-footer::before {
+    content: "📝 ";
+    font-size: 1.2rem;
+    opacity: 0.7;
+}
+
+.wp-block-medium-blocks-large-quote::before {
+    content: "💬 ";
+}
+
+.wp-block-medium-blocks-story-header::before {
+    content: "📰 ";
+}
+
+.wp-block-medium-blocks-divider::before {
+    content: "➖ ";
+}
+
+.wp-block-medium-blocks-author-card::before {
+    content: "👤 ";
+}
+
+.wp-block-medium-blocks-reading-progress::before {
+    content: "📊 ";
+}
+
+.wp-block-medium-blocks-clap-counter::before {
+    content: "👏 ";
+}
+
+.wp-block-medium-blocks-story-footer::before {
+    content: "🏁 ";
+}

@@ -1,0 +1,207 @@
+# Medium Blocks
+# Copyright (C) 2024 Chris Verbick
+# This file is distributed under the same license as the Medium Blocks package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Medium Blocks 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/yourusername/medium-blocks/issues\n"
+"POT-Creation-Date: 2024-09-20 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Medium Blocks Settings"
+msgstr ""
+
+msgid "Medium Blocks"
+msgstr ""
+
+msgid "Typography & Reading"
+msgstr ""
+
+msgid "Customize the typography and reading experience for Medium-style posts."
+msgstr ""
+
+msgid "Article Font Family"
+msgstr ""
+
+msgid "Choose the font family for article content."
+msgstr ""
+
+msgid "Base Font Size"
+msgstr ""
+
+msgid "Base font size in pixels (14-24px)."
+msgstr ""
+
+msgid "Line Height"
+msgstr ""
+
+msgid "Line height multiplier (1.2-2.0)."
+msgstr ""
+
+msgid "Show Reading Time"
+msgstr ""
+
+msgid "Display estimated reading time at the top of articles"
+msgstr ""
+
+msgid "Layout Settings"
+msgstr ""
+
+msgid "Configure the overall layout and appearance of Medium-style posts."
+msgstr ""
+
+msgid "Content Width (px)"
+msgstr ""
+
+msgid "Maximum width for Medium content area (default: 740px)."
+msgstr ""
+
+msgid "Apply Medium Styling to All Posts"
+msgstr ""
+
+msgid "Apply Medium styling to all posts"
+msgstr ""
+
+msgid "Enable Dark Mode Support"
+msgstr ""
+
+msgid "Enable automatic dark/light mode based on user preference"
+msgstr ""
+
+msgid "Medium Features"
+msgstr ""
+
+msgid "Enable or disable specific Medium platform features."
+msgstr ""
+
+msgid "Enable Clap System"
+msgstr ""
+
+msgid "Enable Medium-style clap/applause system"
+msgstr ""
+
+msgid "Enable Text Highlighting"
+msgstr ""
+
+msgid "Enable text highlighting functionality"
+msgstr ""
+
+msgid "Disable Comments"
+msgstr ""
+
+msgid "Disable comments on posts using Medium blocks"
+msgstr ""
+
+msgid "External Links"
+msgstr ""
+
+msgid "Configure external links and attribution to Medium."
+msgstr ""
+
+msgid "Medium Article URL"
+msgstr ""
+
+msgid "Enter the URL to your Medium article for the \"Read on Medium\" badge."
+msgstr ""
+
+msgid "Show \"Read on Medium\" Badge"
+msgstr ""
+
+msgid "Display a \"Read on Medium\" badge linking to the original article"
+msgstr ""
+
+msgid "Block Management"
+msgstr ""
+
+msgid "Control which WordPress blocks are available in the editor."
+msgstr ""
+
+msgid "Disable Core WordPress Blocks"
+msgstr ""
+
+msgid "Remove all core WordPress blocks except essential ones"
+msgstr ""
+
+msgid "This will hide most core blocks, keeping only selected ones below."
+msgstr ""
+
+msgid "Keep These Core Blocks"
+msgstr ""
+
+msgid "Select which core blocks to keep when disabling core blocks."
+msgstr ""
+
+msgid "Save Settings"
+msgstr ""
+
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+msgid "Security check failed. Please try again."
+msgstr ""
+
+msgid "Highlight Text"
+msgstr ""
+
+msgid "Add highlighted text..."
+msgstr ""
+
+msgid "Highlight Settings"
+msgstr ""
+
+msgid "Highlight Color:"
+msgstr ""
+
+msgid "Text Color:"
+msgstr ""
+
+msgid "Large Quote"
+msgstr ""
+
+msgid "Add quote text..."
+msgstr ""
+
+msgid "Add citation..."
+msgstr ""
+
+msgid "Quote Settings"
+msgstr ""
+
+msgid "Quote Size"
+msgstr ""
+
+msgid "Small"
+msgstr ""
+
+msgid "Medium"
+msgstr ""
+
+msgid "Large"
+msgstr ""
+
+msgid "Extra Large"
+msgstr ""
+
+msgid "Story Header"
+msgstr ""
+
+msgid "Add Featured Image"
+msgstr ""
+
+msgid "Story title..."
+msgstr ""
+
+msgid "Story subtitle..."
+msgstr ""
+
+msgid "Header Settings"
+msgstr ""
+
+msgid "Show Date"
+msgstr ""

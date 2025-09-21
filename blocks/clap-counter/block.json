@@ -1,0 +1,29 @@
+{
+    "apiVersion": 2,
+    "name": "medium-blocks/clap-counter",
+    "title": "Clap Counter",
+    "category": "medium-blocks",
+    "icon": "thumbs-up",
+    "description": "Add Medium's iconic clap/applause system to your posts.",
+    "keywords": ["clap", "applause", "engagement", "medium", "reaction"],
+    "supports": {
+        "html": false,
+        "align": false,
+        "multiple": false
+    },
+    "attributes": {
+        "initialCount": {
+            "type": "number",
+            "default": 0
+        },
+        "maxClaps": {
+            "type": "number",
+            "default": 50
+        },
+        "position": {
+            "type": "string",
+            "default": "left"
+        }
+    },
+    "textdomain": "medium-blocks"
+}

@@ -1,0 +1,45 @@
+/**
+ * Medium Blocks Common Styles
+ * Shared styles for both editor and frontend
+ */
+
+/* Typography foundations */
+.wp-block-medium-blocks-highlight-text,
+.wp-block-medium-blocks-large-quote,
+.wp-block-medium-blocks-story-header,
+.wp-block-medium-blocks-divider,
+.wp-block-medium-blocks-author-card,
+.wp-block-medium-blocks-story-footer {
+    font-family: "Charter", "Bitstream Charter", "Sitka Text", Cambria, serif;
+}
+
+/* Common spacing */
+.wp-block-medium-blocks-story-header,
+.wp-block-medium-blocks-large-quote,
+.wp-block-medium-blocks-divider,
+.wp-block-medium-blocks-author-card,
+.wp-block-medium-blocks-story-footer {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+/* Accessibility */
+.wp-block-medium-blocks-clap-counter .clap-button:focus,
+.wp-block-medium-blocks-author-card .follow-button:focus,
+.wp-block-medium-blocks-story-footer .action-button:focus {
+    outline: 2px solid #1a8917;
+    outline-offset: 2px;
+}
+
+/* Print styles */
+@media print {
+    .wp-block-medium-blocks-reading-progress,
+    .wp-block-medium-blocks-clap-counter {
+        display: none;
+    }
+
+    .wp-block-medium-blocks-author-card .follow-button,
+    .wp-block-medium-blocks-story-footer .action-button {
+        display: none;
+    }
+}

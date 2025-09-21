@@ -1,0 +1,45 @@
+{
+    "apiVersion": 2,
+    "name": "medium-blocks/story-footer",
+    "title": "Story Footer",
+    "category": "medium-blocks",
+    "icon": "editor-insertmore",
+    "description": "Call-to-action sections with engagement stats, reading time, and publication date display.",
+    "keywords": ["footer", "cta", "call-to-action", "stats", "engagement", "medium"],
+    "supports": {
+        "html": false,
+        "align": false
+    },
+    "attributes": {
+        "title": {
+            "type": "string",
+            "default": ""
+        },
+        "description": {
+            "type": "string",
+            "default": ""
+        },
+        "callToAction": {
+            "type": "string",
+            "default": ""
+        },
+        "actionUrl": {
+            "type": "string",
+            "default": ""
+        },
+        "showStats": {
+            "type": "boolean",
+            "default": true
+        },
+        "readTime": {
+            "type": "string",
+            "default": ""
+        },
+        "publishDate": {
+            "type": "string",
+            "default": ""
+        }
+    },
+    "textdomain": "medium-blocks"
+}
+

@@ -1,0 +1,41 @@
+{
+    "apiVersion": 2,
+    "name": "medium-blocks/author-card",
+    "title": "Author Card",
+    "category": "medium-blocks",
+    "icon": "admin-users",
+    "description": "Professional author profiles with avatars, bio, follower count, and follow buttons.",
+    "keywords": ["author", "profile", "bio", "avatar", "follow", "medium"],
+    "supports": {
+        "html": false,
+        "align": false
+    },
+    "attributes": {
+        "authorName": {
+            "type": "string",
+            "default": ""
+        },
+        "authorImage": {
+            "type": "string",
+            "default": ""
+        },
+        "authorBio": {
+            "type": "string",
+            "default": ""
+        },
+        "authorUrl": {
+            "type": "string",
+            "default": ""
+        },
+        "followersCount": {
+            "type": "string",
+            "default": ""
+        },
+        "showFollowButton": {
+            "type": "boolean",
+            "default": true
+        }
+    },
+    "textdomain": "medium-blocks"
+}
+

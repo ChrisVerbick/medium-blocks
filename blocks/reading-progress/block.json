@@ -1,0 +1,30 @@
+{
+    "apiVersion": 2,
+    "name": "medium-blocks/reading-progress",
+    "title": "Reading Progress",
+    "category": "medium-blocks",
+    "icon": "chart-line",
+    "description": "Fixed progress bar showing reading completion with customizable position and styling.",
+    "keywords": ["progress", "reading", "bar", "completion", "medium"],
+    "supports": {
+        "html": false,
+        "align": false,
+        "multiple": false
+    },
+    "attributes": {
+        "position": {
+            "type": "string",
+            "default": "top"
+        },
+        "color": {
+            "type": "string",
+            "default": "#1a8917"
+        },
+        "thickness": {
+            "type": "number",
+            "default": 3
+        }
+    },
+    "textdomain": "medium-blocks"
+}
+

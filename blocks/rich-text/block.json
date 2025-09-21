@@ -1,0 +1,73 @@
+{
+    "apiVersion": 2,
+    "name": "medium-blocks/rich-text",
+    "title": "Rich Text",
+    "category": "medium-blocks",
+    "icon": "editor-textcolor",
+    "description": "A rich text editor with comprehensive formatting options including bold, italic, links, lists, and more.",
+    "keywords": ["rich", "text", "editor", "formatting", "medium", "wysiwyg"],
+    "supports": {
+        "html": true,
+        "align": ["left", "center", "right"],
+        "color": {
+            "background": true,
+            "text": true
+        },
+        "typography": {
+            "fontSize": true,
+            "lineHeight": true
+        },
+        "spacing": {
+            "padding": true,
+            "margin": true
+        }
+    },
+    "attributes": {
+        "content": {
+            "type": "string",
+            "default": ""
+        },
+        "textAlign": {
+            "type": "string",
+            "default": "left"
+        },
+        "fontSize": {
+            "type": "string",
+            "default": ""
+        },
+        "fontFamily": {
+            "type": "string",
+            "default": ""
+        },
+        "lineHeight": {
+            "type": "string",
+            "default": ""
+        },
+        "backgroundColor": {
+            "type": "string",
+            "default": ""
+        },
+        "textColor": {
+            "type": "string",
+            "default": ""
+        },
+        "padding": {
+            "type": "object",
+            "default": {}
+        },
+        "margin": {
+            "type": "object",
+            "default": {}
+        },
+        "enableDropCap": {
+            "type": "boolean",
+            "default": false
+        },
+        "dropCapText": {
+            "type": "string",
+            "default": ""
+        }
+    },
+    "textdomain": "medium-blocks"
+}
+

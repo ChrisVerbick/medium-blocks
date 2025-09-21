@@ -1,0 +1,42 @@
+{
+    "apiVersion": 2,
+    "name": "medium-blocks/story-header",
+    "title": "Story Header",
+    "category": "medium-blocks",
+    "icon": "heading",
+    "description": "Professional article headers with featured images, title, subtitle, and date components.",
+    "keywords": ["header", "title", "subtitle", "featured", "image", "medium"],
+    "supports": {
+        "html": false,
+        "align": false,
+        "multiple": false
+    },
+    "attributes": {
+        "title": {
+            "type": "string",
+            "default": ""
+        },
+        "subtitle": {
+            "type": "string",
+            "default": ""
+        },
+        "featuredImage": {
+            "type": "string",
+            "default": ""
+        },
+        "imageAlt": {
+            "type": "string",
+            "default": ""
+        },
+        "showDate": {
+            "type": "boolean",
+            "default": true
+        },
+        "customDate": {
+            "type": "string",
+            "default": ""
+        }
+    },
+    "textdomain": "medium-blocks"
+}
+

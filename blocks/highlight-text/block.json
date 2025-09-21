@@ -1,0 +1,28 @@
+{
+    "apiVersion": 2,
+    "name": "medium-blocks/highlight-text",
+    "title": "Highlight Text",
+    "category": "medium-blocks",
+    "icon": "editor-textcolor",
+    "description": "Highlight important text with Medium-style background colors.",
+    "keywords": ["highlight", "text", "emphasis", "medium"],
+    "supports": {
+        "html": false,
+        "align": false
+    },
+    "attributes": {
+        "content": {
+            "type": "string",
+            "default": ""
+        },
+        "highlightColor": {
+            "type": "string",
+            "default": "#ffeb3b"
+        },
+        "textColor": {
+            "type": "string",
+            "default": ""
+        }
+    },
+    "textdomain": "medium-blocks"
+}

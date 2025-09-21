@@ -1,0 +1,28 @@
+{
+    "apiVersion": 2,
+    "name": "medium-blocks/large-quote",
+    "title": "Large Quote",
+    "category": "medium-blocks",
+    "icon": "format-quote",
+    "description": "Display large, prominent quotes in Medium's signature style.",
+    "keywords": ["quote", "blockquote", "citation", "medium"],
+    "supports": {
+        "html": false,
+        "align": ["wide", "full"]
+    },
+    "attributes": {
+        "content": {
+            "type": "string",
+            "default": ""
+        },
+        "citation": {
+            "type": "string",
+            "default": ""
+        },
+        "size": {
+            "type": "string",
+            "default": "large"
+        }
+    },
+    "textdomain": "medium-blocks"
+}

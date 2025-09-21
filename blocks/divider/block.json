@@ -1,0 +1,29 @@
+{
+    "apiVersion": 2,
+    "name": "medium-blocks/divider",
+    "title": "Divider",
+    "category": "medium-blocks",
+    "icon": "minus",
+    "description": "Elegant section breaks with multiple styles including dots, lines, or stars.",
+    "keywords": ["divider", "separator", "break", "section", "medium"],
+    "supports": {
+        "html": false,
+        "align": ["left", "center", "right"]
+    },
+    "attributes": {
+        "style": {
+            "type": "string",
+            "default": "dots"
+        },
+        "width": {
+            "type": "string",
+            "default": "normal"
+        },
+        "alignment": {
+            "type": "string",
+            "default": "center"
+        }
+    },
+    "textdomain": "medium-blocks"
+}
+
